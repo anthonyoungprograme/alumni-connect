@@ -1,0 +1,542 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1108</width>
+    <height>724</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="verticalLayout">
+    <item>
+     <widget class="QStackedWidget" name="stackedWidget">
+      <property name="font">
+       <font>
+        <family>Academy Engraved LET</family>
+        <pointsize>24</pointsize>
+       </font>
+      </property>
+      <property name="currentIndex">
+       <number>0</number>
+      </property>
+      <widget class="QWidget" name="page_welcome">
+       <widget class="QLabel" name="label_professor">
+        <property name="geometry">
+         <rect>
+          <x>10</x>
+          <y>260</y>
+          <width>421</width>
+          <height>29</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>Project Instructor: Dr. Mohammad Azhar</string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_project_maker">
+        <property name="geometry">
+         <rect>
+          <x>12</x>
+          <y>391</y>
+          <width>294</width>
+          <height>29</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>Project Maker: Ziyang Zhang</string>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="pushButton_continue">
+        <property name="geometry">
+         <rect>
+          <x>420</x>
+          <y>520</y>
+          <width>221</width>
+          <height>71</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>Continue</string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_welcome_title">
+        <property name="geometry">
+         <rect>
+          <x>210</x>
+          <y>36</y>
+          <width>641</width>
+          <height>111</height>
+         </rect>
+        </property>
+        <property name="font">
+         <font>
+          <family>Academy Engraved LET</family>
+          <pointsize>73</pointsize>
+         </font>
+        </property>
+        <property name="text">
+         <string>Alumni Connect</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignmentFlag::AlignCenter</set>
+        </property>
+       </widget>
+      </widget>
+      <widget class="QWidget" name="page_home">
+       <widget class="QPushButton" name="pushButton_exit">
+        <property name="geometry">
+         <rect>
+          <x>400</x>
+          <y>500</y>
+          <width>231</width>
+          <height>51</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>Exit</string>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="pushButton_alumni_login">
+        <property name="geometry">
+         <rect>
+          <x>400</x>
+          <y>290</y>
+          <width>231</width>
+          <height>51</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>Alumni Registration</string>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="pushButton_student_login">
+        <property name="geometry">
+         <rect>
+          <x>400</x>
+          <y>180</y>
+          <width>231</width>
+          <height>51</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>Student Registration</string>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="pushButton_view_alumni">
+        <property name="geometry">
+         <rect>
+          <x>400</x>
+          <y>400</y>
+          <width>231</width>
+          <height>51</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>View Alumni</string>
+        </property>
+       </widget>
+      </widget>
+      <widget class="QWidget" name="page_alumni_login">
+       <layout class="QVBoxLayout" name="verticalLayout_5">
+        <item>
+         <widget class="QLabel" name="label_alumni_title">
+          <property name="text">
+           <string>Alumni Registration</string>
+          </property>
+          <property name="alignment">
+           <set>Qt::AlignmentFlag::AlignCenter</set>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLabel" name="label_alumni_name_prompt">
+          <property name="text">
+           <string>Name:</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLineEdit" name="lineEdit_alumni_name"/>
+        </item>
+        <item>
+         <widget class="QLabel" name="label_alumni_major_prompt">
+          <property name="text">
+           <string>Major:</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLineEdit" name="lineEdit_alumni_major"/>
+        </item>
+        <item>
+         <widget class="QLabel" name="label_alumni_company_prompt">
+          <property name="text">
+           <string>Company:</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLineEdit" name="lineEdit_alumni_company"/>
+        </item>
+        <item>
+         <widget class="QLabel" name="label_alumni_job_prompt">
+          <property name="text">
+           <string>Job Title:</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLineEdit" name="lineEdit_alumni_job"/>
+        </item>
+        <item>
+         <widget class="QLabel" name="label_alumni_school_prompt">
+          <property name="text">
+           <string>Alumni School:</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLineEdit" name="lineEdit_alumni_school"/>
+        </item>
+        <item>
+         <widget class="QLabel" name="label_alumni_description_prompt">
+          <property name="text">
+           <string>Description:</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLineEdit" name="lineEdit_alumni_description"/>
+        </item>
+        <item>
+         <widget class="QPushButton" name="pushButton_back_from_alumni">
+          <property name="text">
+           <string>Back</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QPushButton" name="pushButton_alumni_submit">
+          <property name="text">
+           <string>Submit</string>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+      <widget class="QWidget" name="page_alumni_dashboard">
+       <layout class="QVBoxLayout" name="verticalLayout_6">
+        <item>
+         <widget class="QLabel" name="label_alumni_dashboard_title">
+          <property name="text">
+           <string>Alumni Dashboard</string>
+          </property>
+          <property name="alignment">
+           <set>Qt::AlignmentFlag::AlignCenter</set>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLabel" name="label_alumni_dashboard_welcome">
+          <property name="text">
+           <string/>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QPushButton" name="pushButton_edit_alumni">
+          <property name="text">
+           <string>Edit Information</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QPushButton" name="pushButton_back_alumni_dashboard">
+          <property name="text">
+           <string>Back</string>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+      <widget class="QWidget" name="page_match_result">
+       <layout class="QVBoxLayout" name="verticalLayout_4">
+        <item>
+         <widget class="QLabel" name="label_match_title">
+          <property name="text">
+           <string>Top 3 Recommended Mentors</string>
+          </property>
+          <property name="alignment">
+           <set>Qt::AlignmentFlag::AlignCenter</set>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QTextBrowser" name="textBrowser_match_result"/>
+        </item>
+        <item>
+         <widget class="QPushButton" name="pushButton_back_match">
+          <property name="text">
+           <string>Back</string>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+      <widget class="QWidget" name="page_student_login">
+       <layout class="QVBoxLayout" name="verticalLayout_2">
+        <item>
+         <widget class="QLabel" name="label_student_title">
+          <property name="font">
+           <font>
+            <family>Academy Engraved LET</family>
+            <pointsize>24</pointsize>
+           </font>
+          </property>
+          <property name="text">
+           <string>Student Registration</string>
+          </property>
+          <property name="alignment">
+           <set>Qt::AlignmentFlag::AlignCenter</set>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLabel" name="label_name_prompt">
+          <property name="text">
+           <string>Name:</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLineEdit" name="lineEdit_student_name"/>
+        </item>
+        <item>
+         <widget class="QLabel" name="label_major_prompt">
+          <property name="text">
+           <string>Major:</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLineEdit" name="lineEdit_student_major"/>
+        </item>
+        <item>
+         <widget class="QLabel" name="label_interest_prompt">
+          <property name="text">
+           <string>Interest:</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLineEdit" name="lineEdit_student_interest"/>
+        </item>
+        <item>
+         <widget class="QLabel" name="label_goal_prompt">
+          <property name="text">
+           <string>Career Goal:</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLineEdit" name="lineEdit_student_goal"/>
+        </item>
+        <item>
+         <widget class="QLabel" name="label_school_prompt">
+          <property name="text">
+           <string>Target School:</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLineEdit" name="lineEdit_student_school"/>
+        </item>
+        <item>
+         <widget class="QPushButton" name="pushButton_student_submit">
+          <property name="text">
+           <string>Submit</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QPushButton" name="pushButton_back_from_student">
+          <property name="text">
+           <string>Back</string>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+      <widget class="QWidget" name="page_student_dashboard">
+       <layout class="QVBoxLayout" name="verticalLayout_3">
+        <item>
+         <widget class="QLabel" name="label_dashboard_title">
+          <property name="text">
+           <string>Student Dashboard</string>
+          </property>
+          <property name="alignment">
+           <set>Qt::AlignmentFlag::AlignCenter</set>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLabel" name="label_dashboard_welcome">
+          <property name="text">
+           <string>greetings</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QPushButton" name="pushButton_match">
+          <property name="text">
+           <string>Match Mentors</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QPushButton" name="pushButton_edit_student">
+          <property name="text">
+           <string>Edit Information</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QPushButton" name="pushButton_back_dashboard">
+          <property name="text">
+           <string>Back</string>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+      <widget class="QWidget" name="page_alumni_list">
+       <widget class="QListWidget" name="alumniListWidget">
+        <property name="geometry">
+         <rect>
+          <x>0</x>
+          <y>30</y>
+          <width>1081</width>
+          <height>591</height>
+         </rect>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="pushButton_back_from_list">
+        <property name="geometry">
+         <rect>
+          <x>20</x>
+          <y>540</y>
+          <width>141</width>
+          <height>51</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>Back</string>
+        </property>
+       </widget>
+      </widget>
+      <widget class="QWidget" name="page_profile">
+       <widget class="QLabel" name="label_name">
+        <property name="geometry">
+         <rect>
+          <x>20</x>
+          <y>20</y>
+          <width>161</width>
+          <height>31</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>Name: </string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_major">
+        <property name="geometry">
+         <rect>
+          <x>20</x>
+          <y>70</y>
+          <width>161</width>
+          <height>31</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>Major: </string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_company">
+        <property name="geometry">
+         <rect>
+          <x>20</x>
+          <y>130</y>
+          <width>161</width>
+          <height>31</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>Company:</string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_job">
+        <property name="geometry">
+         <rect>
+          <x>20</x>
+          <y>200</y>
+          <width>161</width>
+          <height>31</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>Job: </string>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="pushButton_back_profile">
+        <property name="geometry">
+         <rect>
+          <x>20</x>
+          <y>530</y>
+          <width>131</width>
+          <height>51</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>Back</string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_description">
+        <property name="geometry">
+         <rect>
+          <x>20</x>
+          <y>260</y>
+          <width>1061</width>
+          <height>111</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>Description</string>
+        </property>
+       </widget>
+      </widget>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>1108</width>
+     <height>42</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
